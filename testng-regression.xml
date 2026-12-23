@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM Regression Suite" verbose="1">
+    <groups>
+        <run>
+            <include name="regression"/>
+        </run>
+    </groups>
+    <test name="Regression Tests">
+        <packages>
+            <package name="com.orangehrm.tests"/>
+        </packages>
+    </test>
+</suite>

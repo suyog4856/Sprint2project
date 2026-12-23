@@ -1,0 +1,23 @@
+# Reference docs (excluded per request)
+reference/
+
+# Local portable tooling
+.tools/
+
+# Maven build output & test artifacts
+target/
+
+# Logs
+*.log
+
+# IDE / Editor files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
